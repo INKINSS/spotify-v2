@@ -3,12 +3,13 @@
 
 @custom-variant dark (&:is(.dark *));
 
-*,
-*::before,
-*::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@theme {
+    --color-grayLight: rgb(31,31,31);
+    --color-grayExtraLight: rgb(179, 179, 179);
+}
+
+body {
+    background: rgb(0,0,0);
 }
 
 @theme inline {
